@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#3E2723" />
+    <title>Page Not Found · Fatiha Venture Ltd.</title>
+    <meta name="description" content="The page you were looking for could not be found." />
+    <meta name="robots" content="noindex" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --espresso: #3E2723;
+        --mocha:    #5D4037;
+        --gold:     #C89B6C;
+        --gold-h:   #B88A55;
+        --cream:    #E8D5C4;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { min-height: 100%; }
+      body {
+        background: var(--espresso);
+        color: var(--cream);
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+        text-align: center;
+        min-height: 100vh;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap { max-width: 32rem; }
+      .badge {
+        display: inline-block;
+        font-size: 0.7rem;
+        letter-spacing: 0.3em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 1.5rem;
+      }
+      h1 {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-weight: 600;
+        font-size: clamp(3rem, 10vw, 5.5rem);
+        line-height: 1.05;
+        letter-spacing: -0.02em;
+        margin-bottom: 1.25rem;
+      }
+      h1 .gold { color: var(--gold); }
+      p {
+        font-size: 1rem;
+        line-height: 1.7;
+        color: rgba(232, 213, 196, 0.75);
+        margin-bottom: 2.5rem;
+      }
+      a.cta {
+        display: inline-block;
+        background: var(--gold);
+        color: var(--espresso);
+        font-size: 0.8rem;
+        font-weight: 500;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        text-decoration: none;
+        padding: 0.9rem 2rem;
+        transition: background 200ms ease, box-shadow 200ms ease;
+      }
+      a.cta:hover { background: var(--gold-h); box-shadow: 0 0 30px rgba(200,155,108,0.45); }
+      .dot { display: inline-block; width: 0.45rem; height: 0.45rem; background: var(--gold); border-radius: 50%; vertical-align: middle; margin: 0 0.5rem 0.2rem; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <p class="badge">Error 404</p>
+      <h1>Page <span class="gold">Not Found</span></h1>
+      <p>
+        The page you&apos;re looking for doesn&apos;t exist or has been moved.
+        Let&apos;s get you back to the main site.
+      </p>
+      <a class="cta" href="/">Back to Home</a>
+    </div>
+  </body>
+</html>
